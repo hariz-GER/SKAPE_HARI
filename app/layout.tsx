@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const isProd = process.env.NODE_ENV === "production";
 const basePath = isProd
-  ? (process.env.NEXT_PUBLIC_BASE_PATH ?? "/SKAPE_final").replace(/\/$/, "")
+  ? (process.env.NEXT_PUBLIC_BASE_PATH ?? "/SKAPE_HARI").replace(/\/$/, "")
   : "";
 
 const rootStyle = {
