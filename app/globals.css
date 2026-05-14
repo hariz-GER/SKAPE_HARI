@@ -22,6 +22,7 @@ body {
   margin: 0;
   padding: 0;
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -1075,7 +1076,14 @@ a {
 
 @media (max-width: 700px) {
   .hero-scene {
-    height: 340vh;
+    height: 320vh;
+  }
+
+  .hero-nav {
+    top: 0.85rem;
+    left: 0.85rem;
+    right: 0.85rem;
+    gap: 0.8rem;
   }
 
   .hero-brand {
@@ -1090,10 +1098,12 @@ a {
   .hero-intro h1 {
     font-size: clamp(2rem, 10.5vw, 3.45rem);
     white-space: normal;
+    letter-spacing: 0;
   }
 
   .hero-subtext {
     font-size: 0.93rem;
+    width: min(92vw, 24rem);
   }
 
   .hero-actions {
@@ -1102,8 +1112,8 @@ a {
   }
 
   .hero-house {
-    width: min(152vw, 860px);
-    bottom: -20vh;
+    width: min(142vw, 760px);
+    bottom: -17vh;
   }
 
   .cloud-far {
@@ -1125,6 +1135,7 @@ a {
 
   .hero-wordmark-main {
     font-size: clamp(2.6rem, 20vw, 5.3rem);
+    letter-spacing: 0;
   }
 
   .hero-wordmark-sub {
@@ -1133,6 +1144,7 @@ a {
 
   .about-strip,
   .services,
+  .portfolio,
   .contact {
     padding-top: 4.4rem;
   }
@@ -1153,9 +1165,195 @@ a {
   .section-heading-row {
     flex-direction: column;
     align-items: start;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
   }
 
   .stats-grid {
     grid-template-columns: 1fr;
+  }
+
+  .service-card,
+  .portfolio-project,
+  .contact-shell {
+    border-radius: 18px;
+  }
+
+  .portfolio-project-toggle {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .portfolio-project-title {
+    font-size: clamp(1.55rem, 8vw, 2.25rem);
+  }
+
+  .portfolio-project-toggle-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-shell {
+    align-items: start;
+  }
+
+  .contact-cta {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-shell {
+    width: min(100% - 2rem, 1160px);
+  }
+
+  .hero-nav {
+    top: 0.75rem;
+    left: 0.75rem;
+    right: 0.75rem;
+  }
+
+  .hero-brand {
+    font-size: clamp(1.08rem, 8vw, 1.38rem);
+  }
+
+  .hero-nav-cta {
+    padding: 0.52rem 0.78rem;
+    font-size: 0.58rem;
+    white-space: nowrap;
+  }
+
+  .hero-intro {
+    top: 16vh;
+    width: min(100% - 1.5rem, 26rem);
+  }
+
+  .hero-intro h1 {
+    font-size: clamp(2.35rem, 13.6vw, 3.35rem);
+    line-height: 1.02;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-actions {
+    margin-top: 1.35rem;
+  }
+
+  .btn-dark {
+    width: min(100%, 16rem);
+    padding: 0.88rem 1.1rem;
+    font-size: 0.7rem;
+    text-align: center;
+  }
+
+  .hero-house {
+    width: 168vw;
+    max-width: 680px;
+    bottom: -13vh;
+  }
+
+  .hero-wordmark {
+    top: 58%;
+    width: min(100% - 1.5rem, 30rem);
+  }
+
+  .hero-wordmark-main {
+    font-size: clamp(3.05rem, 20vw, 4.9rem);
+  }
+
+  .hero-wordmark-sub {
+    font-size: clamp(0.92rem, 6.4vw, 1.55rem);
+  }
+
+  .about-arrows-video {
+    width: 100%;
+    border-radius: 18px;
+  }
+
+  .about-arrows-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+    width: 100%;
+    max-width: 22rem;
+  }
+
+  .about-arrow {
+    width: 100%;
+  }
+
+  .about-arrow:not(:first-child) {
+    margin-left: 0;
+  }
+
+  .about-grid p,
+  .service-card p,
+  .portfolio-brief p,
+  .contact p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .service-card,
+  .portfolio-project,
+  .contact-shell {
+    padding: 1.15rem;
+  }
+
+  .portfolio-media {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-brand {
+    font-size: 1.02rem;
+  }
+
+  .hero-nav-cta {
+    padding-inline: 0.65rem;
+  }
+
+  .hero-intro h1 {
+    font-size: 2.35rem;
+  }
+
+  .hero-house {
+    width: 180vw;
+    bottom: -11vh;
+  }
+
+  .section-kicker,
+  .service-card span,
+  .portfolio-project-kicker {
+    letter-spacing: 0.12em;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero-scene {
+    height: 280vh;
+  }
+
+  .hero-nav {
+    top: 0.7rem;
+  }
+
+  .hero-intro {
+    top: 18vh;
+  }
+
+  .hero-intro h1 {
+    font-size: clamp(2.2rem, 7vw, 3.8rem);
+    white-space: nowrap;
+  }
+
+  .hero-actions {
+    margin-top: 1rem;
+  }
+
+  .hero-house {
+    width: min(92vw, 660px);
+    bottom: -28vh;
   }
 }
